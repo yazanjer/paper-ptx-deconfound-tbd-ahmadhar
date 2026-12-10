@@ -388,3 +388,19 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 [pg_bl_unet_r34_kaggle s3] ep0 cls=0.6543 seg=1.3091 val_auroc=0.7543 val_sens95=0.2783 val_sens95_untreated=0.0645 val_dice_pos=0.0523 minutes=1.2864
 [pg_bl_unet_r34_kaggle s3] ep1 cls=0.5716 seg=1.0020 val_auroc=0.8592 val_sens95=0.3913 val_sens95_untreated=0.0000 val_dice_pos=0.1893 minutes=2.5631
 [pg_bl_unet_r34_kaggle s3] ep2 cls=0.4907 seg=0.8291 val_auroc=0.8693 val_sens95=0.4565 val_sens95_untreated=0.0645 val_dice_pos=0.2976 minutes=3.8424
+pushed: progress 17:22
+[pg_bl_unet_r34_kaggle s3] ep3 cls=0.4329 seg=0.7494 val_auroc=0.8521 val_sens95=0.4783 val_sens95_untreated=0.0968 val_dice_pos=0.3150 minutes=5.1370
+[pg_bl_unet_r34_kaggle s3] ep4 cls=0.3840 seg=0.6968 val_auroc=0.9075 val_sens95=0.5696 val_sens95_untreated=0.2581 val_dice_pos=0.3824 minutes=6.4315
+[pg_bl_unet_r34_kaggle s3] ep5 cls=0.3646 seg=0.6660 val_auroc=0.9225 val_sens95=0.6565 val_sens95_untreated=0.3226 val_dice_pos=0.3959 minutes=7.7251
+[pg_bl_unet_r34_kaggle s3] ep6 cls=0.3283 seg=0.6232 val_auroc=0.9155 val_sens95=0.5913 val_sens95_untreated=0.3226 val_dice_pos=0.4297 minutes=8.9996
+[pg_bl_unet_r34_kaggle s3] ep7 cls=0.3268 seg=0.6122 val_auroc=0.9157 val_sens95=0.5957 val_sens95_untreated=0.2258 val_dice_pos=0.3862 minutes=10.2770
+[pg_bl_unet_r34_kaggle s3] ep8 cls=0.2967 seg=0.5830 val_auroc=0.9278 val_sens95=0.6087 val_sens95_untreated=0.3226 val_dice_pos=0.4229 minutes=11.5526
+[pg_bl_unet_r34_kaggle s3] ep9 cls=0.2745 seg=0.5769 val_auroc=0.9287 val_sens95=0.6087 val_sens95_untreated=0.4194 val_dice_pos=0.4328 minutes=12.8252
+[pg_bl_unet_r34_kaggle s3] ep10 cls=0.2714 seg=0.5526 val_auroc=0.9342 val_sens95=0.6696 val_sens95_untreated=0.3871 val_dice_pos=0.4742 minutes=14.1094
+[pg_bl_unet_r34_kaggle s3] ep11 cls=0.2570 seg=0.5531 val_auroc=0.9321 val_sens95=0.6565 val_sens95_untreated=0.4194 val_dice_pos=0.4135 minutes=15.3846
+[pg_bl_unet_r34_kaggle s3] ep12 cls=0.2276 seg=0.5240 val_auroc=0.9358 val_sens95=0.6348 val_sens95_untreated=0.4839 val_dice_pos=0.4901 minutes=16.6629
+[pg_bl_unet_r34_kaggle s3] ep13 cls=0.1996 seg=0.5099 val_auroc=0.9276 val_sens95=0.6261 val_sens95_untreated=0.4516 val_dice_pos=0.4682 minutes=17.9403
+[pg_bl_unet_r34_kaggle s3] ep14 cls=0.1856 seg=0.4986 val_auroc=0.9415 val_sens95=0.6652 val_sens95_untreated=0.4839 val_dice_pos=0.4755 minutes=19.2152
+[pg_bl_unet_r34_kaggle s3] ep15 cls=0.1691 seg=0.4951 val_auroc=0.9413 val_sens95=0.6652 val_sens95_untreated=0.5484 val_dice_pos=0.4918 minutes=20.4924
+[pg_bl_unet_r34_kaggle s3] ep16 cls=0.1560 seg=0.4926 val_auroc=0.9368 val_sens95=0.6348 val_sens95_untreated=0.4516 val_dice_pos=0.4948 minutes=21.7707
+[pg_bl_unet_r34_kaggle s3] ep17 cls=0.1426 seg=0.4698 val_auroc=0.9361 val_sens95=0.6391 val_sens95_untreated=0.4516 val_dice_pos=0.4561 minutes=23.0481
