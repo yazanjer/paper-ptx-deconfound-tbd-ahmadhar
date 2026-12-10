@@ -317,3 +317,27 @@ pushed: progress 16:02
 [pg_bl_unet_r34_kaggle s0] ep13 cls=0.2039 seg=0.5201 val_auroc=0.9432 val_sens95=0.6913 val_sens95_untreated=0.5161 val_dice_pos=0.4602 minutes=17.9338
 [pg_bl_unet_r34_kaggle s0] ep14 cls=0.1844 seg=0.5099 val_auroc=0.9330 val_sens95=0.6522 val_sens95_untreated=0.3871 val_dice_pos=0.4683 minutes=19.2121
 [pg_bl_unet_r34_kaggle s0] ep15 cls=0.1818 seg=0.5018 val_auroc=0.9353 val_sens95=0.6913 val_sens95_untreated=0.4839 val_dice_pos=0.4622 minutes=20.4922
+pushed: progress 16:22
+[pg_bl_unet_r34_kaggle s0] ep16 cls=0.1583 seg=0.4855 val_auroc=0.9403 val_sens95=0.7000 val_sens95_untreated=0.4516 val_dice_pos=0.4750 minutes=21.7696
+[pg_bl_unet_r34_kaggle s0] ep17 cls=0.1505 seg=0.4866 val_auroc=0.9370 val_sens95=0.7000 val_sens95_untreated=0.4516 val_dice_pos=0.4622 minutes=23.0451
+[pg_bl_unet_r34_kaggle s0] ep18 cls=0.1480 seg=0.4771 val_auroc=0.9369 val_sens95=0.6826 val_sens95_untreated=0.4516 val_dice_pos=0.4690 minutes=24.3267
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_bl_unet_r34_kaggle s0] ep19 cls=0.1355 seg=0.4830 val_auroc=0.9381 val_sens95=0.6913 val_sens95_untreated=0.4839 val_dice_pos=0.4764 minutes=25.6061
+external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+== [pg_a] pg_bl_unet_r34_kaggle seed 1
+/usr/local/lib/python3.11/dist-packages/torch/optim/lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[pg_bl_unet_r34_kaggle s1] ep0 cls=0.6694 seg=1.3092 val_auroc=0.7915 val_sens95=0.3522 val_sens95_untreated=0.0323 val_dice_pos=0.0875 minutes=1.2816
+[pg_bl_unet_r34_kaggle s1] ep1 cls=0.5579 seg=0.9935 val_auroc=0.8439 val_sens95=0.3696 val_sens95_untreated=0.1290 val_dice_pos=0.1076 minutes=2.5585
+[pg_bl_unet_r34_kaggle s1] ep2 cls=0.5050 seg=0.8288 val_auroc=0.9001 val_sens95=0.4957 val_sens95_untreated=0.0968 val_dice_pos=0.3776 minutes=3.8358
+[pg_bl_unet_r34_kaggle s1] ep3 cls=0.4505 seg=0.7569 val_auroc=0.9115 val_sens95=0.5826 val_sens95_untreated=0.1935 val_dice_pos=0.3733 minutes=5.1135
+[pg_bl_unet_r34_kaggle s1] ep4 cls=0.4029 seg=0.7074 val_auroc=0.8872 val_sens95=0.5304 val_sens95_untreated=0.0323 val_dice_pos=0.3062 minutes=6.3924
+[pg_bl_unet_r34_kaggle s1] ep5 cls=0.3854 seg=0.6699 val_auroc=0.9275 val_sens95=0.6087 val_sens95_untreated=0.3226 val_dice_pos=0.4410 minutes=7.6680
+[pg_bl_unet_r34_kaggle s1] ep6 cls=0.3550 seg=0.6378 val_auroc=0.7858 val_sens95=0.2130 val_sens95_untreated=0.0968 val_dice_pos=0.3095 minutes=8.9461
+[pg_bl_unet_r34_kaggle s1] ep7 cls=0.3367 seg=0.6120 val_auroc=0.9263 val_sens95=0.5826 val_sens95_untreated=0.2581 val_dice_pos=0.4130 minutes=10.2225
+[pg_bl_unet_r34_kaggle s1] ep8 cls=0.3195 seg=0.5922 val_auroc=0.9028 val_sens95=0.6087 val_sens95_untreated=0.4839 val_dice_pos=0.4383 minutes=11.5025
+[pg_bl_unet_r34_kaggle s1] ep9 cls=0.2829 seg=0.5762 val_auroc=0.9347 val_sens95=0.6478 val_sens95_untreated=0.3871 val_dice_pos=0.4034 minutes=12.7802
+[pg_bl_unet_r34_kaggle s1] ep10 cls=0.2755 seg=0.5574 val_auroc=0.9265 val_sens95=0.6783 val_sens95_untreated=0.4194 val_dice_pos=0.4879 minutes=14.0461
+[pg_bl_unet_r34_kaggle s1] ep11 cls=0.2414 seg=0.5335 val_auroc=0.9410 val_sens95=0.6913 val_sens95_untreated=0.3871 val_dice_pos=0.4942 minutes=15.3146
