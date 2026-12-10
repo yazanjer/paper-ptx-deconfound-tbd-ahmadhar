@@ -192,3 +192,13 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 [pg_bl_bandaru_auxcls s1] ep3 cls=0.2069 seg=0.4634 aux_cls=0.0544 val_auroc=0.9343 val_sens95=0.6565 val_sens95_untreated=0.4839 val_dice_pos=0.5182 minutes=8.7567
 [pg_bl_bandaru_auxcls s1] ep4 cls=0.1484 seg=0.4321 aux_cls=0.0463 val_auroc=0.9359 val_sens95=0.7130 val_sens95_untreated=0.4194 val_dice_pos=0.5151 minutes=10.9413
 [pg_bl_bandaru_auxcls s1] ep5 cls=0.1226 seg=0.4133 aux_cls=0.0416 val_auroc=0.9310 val_sens95=0.7304 val_sens95_untreated=0.6129 val_dice_pos=0.5039 minutes=13.1330
+pushed: progress 13:22
+[pg_bl_bandaru_auxcls s1] ep6 cls=0.0995 seg=0.3967 aux_cls=0.0382 val_auroc=0.9384 val_sens95=0.7087 val_sens95_untreated=0.5161 val_dice_pos=0.5016 minutes=15.3227
+[pg_bl_bandaru_auxcls s1] ep7 cls=0.0742 seg=0.3795 aux_cls=0.0250 val_auroc=0.9398 val_sens95=0.6870 val_sens95_untreated=0.5806 val_dice_pos=0.5182 minutes=17.5124
+[pg_bl_bandaru_auxcls s1] ep8 cls=0.0485 seg=0.3552 aux_cls=0.0224 val_auroc=0.9406 val_sens95=0.6957 val_sens95_untreated=0.7742 val_dice_pos=0.5468 minutes=19.6973
+[pg_bl_bandaru_auxcls s1] ep9 cls=0.0414 seg=0.3466 aux_cls=0.0254 val_auroc=0.9379 val_sens95=0.7000 val_sens95_untreated=0.6129 val_dice_pos=0.5105 minutes=21.8817
+[pg_bl_bandaru_auxcls s1] ep10 cls=0.0292 seg=0.3314 aux_cls=0.0174 val_auroc=0.9386 val_sens95=0.6739 val_sens95_untreated=0.5161 val_dice_pos=0.5036 minutes=24.0618
+[pg_bl_bandaru_auxcls s1] ep11 cls=0.0189 seg=0.3087 aux_cls=0.0119 val_auroc=0.9275 val_sens95=0.6826 val_sens95_untreated=0.6129 val_dice_pos=0.4766 minutes=26.2367
+[pg_bl_bandaru_auxcls s1] ep12 cls=0.0146 seg=0.3059 aux_cls=0.0099 val_auroc=0.9245 val_sens95=0.6522 val_sens95_untreated=0.4194 val_dice_pos=0.4874 minutes=28.4159
+[pg_bl_bandaru_auxcls s1] ep13 cls=0.0129 seg=0.2893 aux_cls=0.0100 val_auroc=0.9254 val_sens95=0.6652 val_sens95_untreated=0.5806 val_dice_pos=0.4691 minutes=30.6001
+[pg_bl_bandaru_auxcls s1] ep14 cls=0.0064 seg=0.2789 aux_cls=0.0096 val_auroc=0.9326 val_sens95=0.6913 val_sens95_untreated=0.6129 val_dice_pos=0.4749 minutes=32.7854
