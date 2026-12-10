@@ -71,3 +71,14 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 [pg_no_c4 s2] ep1 cls=0.3271 seg=0.5600 adv=0.5254 val_auroc=0.9396 val_sens95=0.6652 val_sens95_untreated=0.3548 val_dice_pos=0.5019 minutes=4.3508
 [pg_no_c4 s2] ep2 cls=0.2367 seg=0.5053 adv=0.5439 val_auroc=0.9412 val_sens95=0.6652 val_sens95_untreated=0.4516 val_dice_pos=0.5294 minutes=6.5312
 [pg_no_c4 s2] ep3 cls=0.1942 seg=0.4602 adv=0.5455 val_auroc=0.9483 val_sens95=0.7435 val_sens95_untreated=0.5806 val_dice_pos=0.5233 minutes=8.7074
+pushed: progress 10:21
+[pg_no_c4 s2] ep4 cls=0.1696 seg=0.4429 adv=0.5574 val_auroc=0.9366 val_sens95=0.6391 val_sens95_untreated=0.4194 val_dice_pos=0.4771 minutes=10.8805
+[pg_no_c4 s2] ep5 cls=0.1193 seg=0.4098 adv=0.5422 val_auroc=0.9368 val_sens95=0.6913 val_sens95_untreated=0.5484 val_dice_pos=0.5385 minutes=13.0524
+[pg_no_c4 s2] ep6 cls=0.0982 seg=0.3929 adv=0.5471 val_auroc=0.9238 val_sens95=0.7087 val_sens95_untreated=0.6129 val_dice_pos=0.5037 minutes=15.2227
+[pg_no_c4 s2] ep7 cls=0.0732 seg=0.3747 adv=0.5598 val_auroc=0.9433 val_sens95=0.7174 val_sens95_untreated=0.5806 val_dice_pos=0.4928 minutes=17.3992
+[pg_no_c4 s2] ep8 cls=0.0535 seg=0.3647 adv=0.5625 val_auroc=0.9450 val_sens95=0.7043 val_sens95_untreated=0.5484 val_dice_pos=0.5261 minutes=19.5702
+[pg_no_c4 s2] ep9 cls=0.0398 seg=0.3453 adv=0.5610 val_auroc=0.9379 val_sens95=0.6913 val_sens95_untreated=0.6129 val_dice_pos=0.4841 minutes=21.7371
+[pg_no_c4 s2] ep10 cls=0.0276 seg=0.3322 adv=0.5761 val_auroc=0.9378 val_sens95=0.7130 val_sens95_untreated=0.5484 val_dice_pos=0.4753 minutes=23.8964
+[pg_no_c4 s2] ep11 cls=0.0155 seg=0.3157 adv=0.5766 val_auroc=0.9358 val_sens95=0.6739 val_sens95_untreated=0.5161 val_dice_pos=0.5020 minutes=26.0617
+[pg_no_c4 s2] ep12 cls=0.0174 seg=0.2988 adv=0.5882 val_auroc=0.9349 val_sens95=0.6522 val_sens95_untreated=0.4516 val_dice_pos=0.4796 minutes=28.2258
+[pg_no_c4 s2] ep13 cls=0.0098 seg=0.2861 adv=0.5829 val_auroc=0.9383 val_sens95=0.6652 val_sens95_untreated=0.5806 val_dice_pos=0.4668 minutes=30.3931
