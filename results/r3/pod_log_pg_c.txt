@@ -58,3 +58,18 @@ pushed: progress 09:41
 [pg_bl_groupdro s1] ep12 cls=0.0548 seg=0.4024 val_auroc=0.9230 val_sens95=0.6870 val_sens95_untreated=0.5161 val_dice_pos=0.4141 minutes=28.5679
 [pg_bl_groupdro s1] ep13 cls=0.0361 seg=0.3879 val_auroc=0.9128 val_sens95=0.6826 val_sens95_untreated=0.5806 val_dice_pos=0.3978 minutes=30.7597
 [pg_bl_groupdro s1] ep14 cls=0.0286 seg=0.3818 val_auroc=0.9222 val_sens95=0.6739 val_sens95_untreated=0.5484 val_dice_pos=0.4226 minutes=32.9510
+pushed: progress 10:02
+[pg_bl_groupdro s1] ep15 cls=0.0243 seg=0.3672 val_auroc=0.9168 val_sens95=0.6739 val_sens95_untreated=0.5161 val_dice_pos=0.4110 minutes=35.1449
+[pg_bl_groupdro s1] ep16 cls=0.0228 seg=0.3716 val_auroc=0.9259 val_sens95=0.6739 val_sens95_untreated=0.5484 val_dice_pos=0.4315 minutes=37.3392
+[pg_bl_groupdro s1] ep17 cls=0.0195 seg=0.3577 val_auroc=0.9227 val_sens95=0.6870 val_sens95_untreated=0.5484 val_dice_pos=0.4272 minutes=39.5304
+[pg_bl_groupdro s1] ep18 cls=0.0226 seg=0.3514 val_auroc=0.9190 val_sens95=0.6783 val_sens95_untreated=0.5484 val_dice_pos=0.4172 minutes=41.7273
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_bl_groupdro s1] ep19 cls=0.0154 seg=0.3536 val_auroc=0.9205 val_sens95=0.6783 val_sens95_untreated=0.5484 val_dice_pos=0.4228 minutes=43.9186
+external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+== [pg_c] pg_bl_groupdro seed 2
+[pg_bl_groupdro s2] ep0 cls=0.4924 seg=1.0554 val_auroc=0.8439 val_sens95=0.4609 val_sens95_untreated=0.1613 val_dice_pos=0.1264 minutes=2.1956
+[pg_bl_groupdro s2] ep1 cls=0.3496 seg=0.7243 val_auroc=0.9263 val_sens95=0.6870 val_sens95_untreated=0.7097 val_dice_pos=0.3882 minutes=4.3884
+[pg_bl_groupdro s2] ep2 cls=0.2843 seg=0.6049 val_auroc=0.9257 val_sens95=0.6174 val_sens95_untreated=0.5484 val_dice_pos=0.4045 minutes=6.5767
+[pg_bl_groupdro s2] ep3 cls=0.2583 seg=0.5528 val_auroc=0.9093 val_sens95=0.6261 val_sens95_untreated=0.6452 val_dice_pos=0.4573 minutes=8.7570
