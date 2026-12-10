@@ -18,3 +18,12 @@ pushed: data ready
 [pg_bl_raddino_ft s0] ep4 cls=0.1313 val_auroc=0.9382 val_sens95=0.6826 val_sens95_untreated=0.5806 minutes=12.1382
 [pg_bl_raddino_ft s0] ep5 cls=0.0880 val_auroc=0.9328 val_sens95=0.6696 val_sens95_untreated=0.5806 minutes=14.5499
 [pg_bl_raddino_ft s0] ep6 cls=0.0596 val_auroc=0.9348 val_sens95=0.6391 val_sens95_untreated=0.5161 minutes=16.9633
+pushed: progress 09:01
+[pg_bl_raddino_ft s0] ep7 cls=0.0562 val_auroc=0.9329 val_sens95=0.5696 val_sens95_untreated=0.3871 minutes=19.3734
+[pg_bl_raddino_ft s0] ep8 cls=0.0313 val_auroc=0.9288 val_sens95=0.6130 val_sens95_untreated=0.3871 minutes=21.7850
+[pg_bl_raddino_ft s0] ep9 cls=0.0340 val_auroc=0.9286 val_sens95=0.6304 val_sens95_untreated=0.4516 minutes=24.1929
+[pg_bl_raddino_ft s0] ep10 cls=0.0169 val_auroc=0.9223 val_sens95=0.6217 val_sens95_untreated=0.4194 minutes=26.5910
+[pg_bl_raddino_ft s0] ep11 cls=0.0172 val_auroc=0.9262 val_sens95=0.6478 val_sens95_untreated=0.4194 minutes=28.9978
+[pg_bl_raddino_ft s0] ep12 cls=0.0110 val_auroc=0.9276 val_sens95=0.6348 val_sens95_untreated=0.3548 minutes=31.3981
+[pg_bl_raddino_ft s0] ep13 cls=0.0077 val_auroc=0.9256 val_sens95=0.6609 val_sens95_untreated=0.5161 minutes=33.7984
+[pg_bl_raddino_ft s0] ep14 cls=0.0057 val_auroc=0.9257 val_sens95=0.6261 val_sens95_untreated=0.4516 minutes=36.2023
