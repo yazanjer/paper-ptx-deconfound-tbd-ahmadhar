@@ -20,7 +20,7 @@ push() {  # results go to their own branch per pod; the code branch is never tou
 }
 stopnow() { echo "=== stop: $1 $(date -u)"; echo "$1" > $R/results/r3/STATUS_$STAGE 2>/dev/null; push "final: $1"; sleep 60; runpodctl stop pod "$RUNPOD_POD_ID"; sleep infinity; }
 unz() { python -c "import zipfile,sys; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])" "$1" "$2"; }
-fetch_zip() { for i in 1 2 3 4 5; do curl -sL -o "$2" "$1" && python -c "import zipfile,sys; sys.exit(0 if zipfile.is_zipfile(sys.argv[1]) else 1)" "$2" && return 0; echo "retry $1"; sleep 45; done; return 1; }
+fetch_zip() { for i in $(seq 1 ${3:-12}); do code=$(curl -sL -w "%{http_code}" -o "$2" "$1"); python -c "import zipfile,sys; sys.exit(0 if zipfile.is_zipfile(sys.argv[1]) else 1)" "$2" && return 0; echo "retry $i $1 (HTTP $code, $(head -c 200 "$2" | tr -d "\n" | tr -cd "[:print:]"))"; sleep $((120 + RANDOM % 180)); done; return 1; }
 
 # ---- code
 if [ ! -d $R/.git ]; then
@@ -52,21 +52,24 @@ print("kaggle credentials written")
 PY
 [ -f ~/.kaggle/access_token ] && export KAGGLE_API_TOKEN="$(cat ~/.kaggle/access_token)"
 
-# ---- data
+prep_external() {  # external sets are needed only after training; Zenodo can be briefly unavailable
+  if [ ! -f $DATA/ptx498/manifest.csv ]; then
+    fetch_zip "https://zenodo.org/api/records/8266529/files/PTX-498-v2-fix.zip/content" $RAW/ptx498.zip && unz $RAW/ptx498.zip $RAW/ptx498 \
+      && python -m ptx.data.prepare ptx498 --raw $RAW/ptx498 --out $DATA && rm -rf $RAW/ptx498 $RAW/ptx498.zip || return 1
+  fi
+  if [ ! -f $DATA/nih/manifest.csv ]; then
+    fetch_zip "https://zenodo.org/api/records/22839698/files/Pneumothorax_Zenodo_READY_v1.0.0.zip/content" $RAW/nih_cohort.zip && unz $RAW/nih_cohort.zip $RAW/nih_cohort || return 1
+    python scripts/r1_fetch_nih.py --raw $RAW/nih --splits splits_pg --split test || return 1
+    python -m ptx.data.prepare nih --raw $RAW/nih --cohort $RAW/nih_cohort --out $DATA || return 1
+  fi
+}
+
+# ---- data (SIIM only before training)
 if [ ! -f $DATA/siim/manifest.csv ]; then
   [ -n "$(find $RAW/siim -name '*.dcm' 2>/dev/null | head -1)" ] || kaggle datasets download -d jesperdramsch/siim-acr-pneumothorax-segmentation-data -p $RAW/siim --unzip -q || stopnow "siim download"
   python -m ptx.data.prepare siim --raw $RAW/siim --out $DATA && rm -rf $RAW/siim || stopnow "siim prepare"
 fi
 python -m ptx.data.device_labels --data $DATA --splits splits_pg --target siim --sync || stopnow "device labels"
-if [ ! -f $DATA/ptx498/manifest.csv ]; then
-  fetch_zip "https://zenodo.org/api/records/8266529/files/PTX-498-v2-fix.zip/content" $RAW/ptx498.zip && unz $RAW/ptx498.zip $RAW/ptx498 \
-    && python -m ptx.data.prepare ptx498 --raw $RAW/ptx498 --out $DATA && rm -rf $RAW/ptx498 $RAW/ptx498.zip || stopnow "ptx498"
-fi
-if [ ! -f $DATA/nih/manifest.csv ]; then
-  fetch_zip "https://zenodo.org/api/records/22839698/files/Pneumothorax_Zenodo_READY_v1.0.0.zip/content" $RAW/nih_cohort.zip && unz $RAW/nih_cohort.zip $RAW/nih_cohort || stopnow "nih cohort zip"
-  python scripts/r1_fetch_nih.py --raw $RAW/nih --splits splits_pg --split test || stopnow "nih fetch"
-  python -m ptx.data.prepare nih --raw $RAW/nih --cohort $RAW/nih_cohort --out $DATA || stopnow "nih prepare"
-fi
 push "data ready"
 
 # ---- train (internal sets only), then external once
@@ -74,7 +77,10 @@ push "data ready"
 NAMES=$(python -c "import yaml;E=yaml.safe_load(open('configs/experiments.yaml'));print(' '.join(i['config'] for i in E['stages']['$STAGE']))")
 BUDGET=$(python -c "print(round(float('$MAX_HOURS')-1.0,2))")
 python scripts/run_queue.py --stage $STAGE --data $DATA --hours $BUDGET || echo "WARN queue exit $?"
-python -m ptx.evaluate_external --runs results/runs --only $NAMES || echo "WARN external exit $?"
 python scripts/upload_weights.py --runs results/runs --only $NAMES --tag weights-r3pg || echo "WARN weight upload"
+push "training finished"
+if prep_external; then
+  python -m ptx.evaluate_external --runs results/runs --only $NAMES || echo "WARN external exit $?"
+else echo "WARN external data unavailable; weights are on release weights-r3pg for a later evaluation pod"; fi
 n=$(ls -d results/runs/pg_*/seed*/EXTERNAL_DONE 2>/dev/null | wc -l)
 stopnow "complete ($n runs with external predictions)"
