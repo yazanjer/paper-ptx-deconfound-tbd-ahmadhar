@@ -336,3 +336,13 @@ external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 == [pg_d] pg_sens_lambda001 seed 2
 [pg_sens_lambda001 s2] ep0 cls=0.5093 seg=1.0580 adv=0.4747 val_auroc=0.9085 val_sens95=0.5391 val_sens95_untreated=0.2581 val_dice_pos=0.2815 minutes=2.2171
+pushed: progress 15:42
+[pg_sens_lambda001 s2] ep1 cls=0.3602 seg=0.7119 adv=0.4742 val_auroc=0.9357 val_sens95=0.6826 val_sens95_untreated=0.4839 val_dice_pos=0.4479 minutes=4.4206
+[pg_sens_lambda001 s2] ep2 cls=0.2703 seg=0.5962 adv=0.4996 val_auroc=0.9177 val_sens95=0.6652 val_sens95_untreated=0.2258 val_dice_pos=0.4193 minutes=6.6195
+[pg_sens_lambda001 s2] ep3 cls=0.2256 seg=0.5362 adv=0.5035 val_auroc=0.9331 val_sens95=0.6826 val_sens95_untreated=0.6452 val_dice_pos=0.4399 minutes=8.8297
+[pg_sens_lambda001 s2] ep4 cls=0.1957 seg=0.5065 adv=0.5398 val_auroc=0.9247 val_sens95=0.6348 val_sens95_untreated=0.4839 val_dice_pos=0.4586 minutes=11.0427
+[pg_sens_lambda001 s2] ep5 cls=0.1509 seg=0.4701 adv=0.5666 val_auroc=0.9412 val_sens95=0.7043 val_sens95_untreated=0.5806 val_dice_pos=0.5273 minutes=13.2424
+[pg_sens_lambda001 s2] ep6 cls=0.1270 seg=0.4537 adv=0.5174 val_auroc=0.9378 val_sens95=0.7261 val_sens95_untreated=0.6452 val_dice_pos=0.4397 minutes=15.4446
+[pg_sens_lambda001 s2] ep7 cls=0.1018 seg=0.4333 adv=0.5608 val_auroc=0.9308 val_sens95=0.6783 val_sens95_untreated=0.5161 val_dice_pos=0.4497 minutes=17.6436
+[pg_sens_lambda001 s2] ep8 cls=0.0793 seg=0.4243 adv=0.5469 val_auroc=0.9212 val_sens95=0.7043 val_sens95_untreated=0.7097 val_dice_pos=0.4562 minutes=19.8408
+[pg_sens_lambda001 s2] ep9 cls=0.0622 seg=0.3980 adv=0.5559 val_auroc=0.9346 val_sens95=0.7174 val_sens95_untreated=0.5484 val_dice_pos=0.4923 minutes=22.0438
