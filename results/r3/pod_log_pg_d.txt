@@ -130,3 +130,13 @@ pushed: progress 12:02
 [pg_bl_raddino_ft s4] ep6 cls=0.0649 val_auroc=0.9342 val_sens95=0.6478 val_sens95_untreated=0.3548 minutes=16.9265
 [pg_bl_raddino_ft s4] ep7 cls=0.0501 val_auroc=0.9299 val_sens95=0.5913 val_sens95_untreated=0.4194 minutes=19.3373
 [pg_bl_raddino_ft s4] ep8 cls=0.0388 val_auroc=0.9291 val_sens95=0.6609 val_sens95_untreated=0.5484 minutes=21.7464
+pushed: progress 12:22
+[pg_bl_raddino_ft s4] ep9 cls=0.0297 val_auroc=0.9352 val_sens95=0.6304 val_sens95_untreated=0.4516 minutes=24.1532
+[pg_bl_raddino_ft s4] ep10 cls=0.0186 val_auroc=0.9313 val_sens95=0.6174 val_sens95_untreated=0.4839 minutes=26.5548
+[pg_bl_raddino_ft s4] ep11 cls=0.0168 val_auroc=0.9285 val_sens95=0.5957 val_sens95_untreated=0.4194 minutes=28.9580
+[pg_bl_raddino_ft s4] ep12 cls=0.0118 val_auroc=0.9280 val_sens95=0.6174 val_sens95_untreated=0.4194 minutes=31.3552
+[pg_bl_raddino_ft s4] ep13 cls=0.0104 val_auroc=0.9264 val_sens95=0.5870 val_sens95_untreated=0.4194 minutes=33.7559
+[pg_bl_raddino_ft s4] ep14 cls=0.0041 val_auroc=0.9289 val_sens95=0.5565 val_sens95_untreated=0.3548 minutes=36.1496
+[pg_bl_raddino_ft s4] ep15 cls=0.0026 val_auroc=0.9262 val_sens95=0.5478 val_sens95_untreated=0.3548 minutes=38.5400
+[pg_bl_raddino_ft s4] ep16 cls=0.0040 val_auroc=0.9261 val_sens95=0.5826 val_sens95_untreated=0.4516 minutes=40.9306
+[pg_bl_raddino_ft s4] ep17 cls=0.0024 val_auroc=0.9255 val_sens95=0.5696 val_sens95_untreated=0.4516 minutes=43.3233
