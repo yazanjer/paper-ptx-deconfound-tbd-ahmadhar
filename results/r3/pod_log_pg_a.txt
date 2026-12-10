@@ -100,3 +100,13 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
   warnings.warn(
 [pg_full s3] ep0 cls=0.6112 seg=1.2363 adv=0.7462 val_auroc=0.7883 val_sens95=0.4957 val_sens95_untreated=0.3226 val_dice_pos=0.1725 minutes=2.1783
 [pg_full s3] ep1 cls=0.3770 seg=0.8163 adv=0.7125 val_auroc=0.9423 val_sens95=0.6652 val_sens95_untreated=0.3548 val_dice_pos=0.4195 minutes=4.3567
+pushed: progress 11:02
+[pg_full s3] ep2 cls=0.2957 seg=0.6162 adv=0.6602 val_auroc=0.9488 val_sens95=0.7261 val_sens95_untreated=0.5484 val_dice_pos=0.4620 minutes=6.5426
+[pg_full s3] ep3 cls=0.2318 seg=0.5558 adv=0.6528 val_auroc=0.9488 val_sens95=0.7261 val_sens95_untreated=0.4194 val_dice_pos=0.4916 minutes=8.7220
+[pg_full s3] ep4 cls=0.1942 seg=0.5224 adv=0.6142 val_auroc=0.9383 val_sens95=0.6652 val_sens95_untreated=0.4839 val_dice_pos=0.4419 minutes=10.8990
+[pg_full s3] ep5 cls=0.1682 seg=0.4868 adv=0.6307 val_auroc=0.9307 val_sens95=0.7000 val_sens95_untreated=0.5484 val_dice_pos=0.4439 minutes=13.0815
+[pg_full s3] ep6 cls=0.1466 seg=0.4745 adv=0.6095 val_auroc=0.9434 val_sens95=0.7000 val_sens95_untreated=0.5484 val_dice_pos=0.4664 minutes=15.2675
+[pg_full s3] ep7 cls=0.1173 seg=0.4514 adv=0.6233 val_auroc=0.9386 val_sens95=0.7261 val_sens95_untreated=0.5806 val_dice_pos=0.4173 minutes=17.4462
+[pg_full s3] ep8 cls=0.0981 seg=0.4288 adv=0.6149 val_auroc=0.9339 val_sens95=0.6609 val_sens95_untreated=0.6129 val_dice_pos=0.4387 minutes=19.6249
+[pg_full s3] ep9 cls=0.0681 seg=0.4183 adv=0.6107 val_auroc=0.9382 val_sens95=0.7174 val_sens95_untreated=0.5806 val_dice_pos=0.4114 minutes=21.8111
+[pg_full s3] ep10 cls=0.0562 seg=0.3937 adv=0.6111 val_auroc=0.9339 val_sens95=0.6826 val_sens95_untreated=0.6774 val_dice_pos=0.4259 minutes=23.9871
