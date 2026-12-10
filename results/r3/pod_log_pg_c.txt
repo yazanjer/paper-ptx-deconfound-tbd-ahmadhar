@@ -281,3 +281,17 @@ pushed: progress 15:22
 [pg_bl_bandaru_auxcls s4] ep6 cls=0.0836 seg=0.3982 aux_cls=0.0340 val_auroc=0.9373 val_sens95=0.6652 val_sens95_untreated=0.3548 val_dice_pos=0.5051 minutes=15.2615
 [pg_bl_bandaru_auxcls s4] ep7 cls=0.0781 seg=0.3768 aux_cls=0.0282 val_auroc=0.9427 val_sens95=0.7304 val_sens95_untreated=0.6452 val_dice_pos=0.5359 minutes=17.4332
 [pg_bl_bandaru_auxcls s4] ep8 cls=0.0511 seg=0.3636 aux_cls=0.0237 val_auroc=0.9393 val_sens95=0.6826 val_sens95_untreated=0.5484 val_dice_pos=0.5516 minutes=19.6113
+pushed: progress 15:42
+[pg_bl_bandaru_auxcls s4] ep9 cls=0.0493 seg=0.3481 aux_cls=0.0189 val_auroc=0.9365 val_sens95=0.6826 val_sens95_untreated=0.6452 val_dice_pos=0.5194 minutes=21.7903
+[pg_bl_bandaru_auxcls s4] ep10 cls=0.0262 seg=0.3247 aux_cls=0.0203 val_auroc=0.9440 val_sens95=0.7000 val_sens95_untreated=0.5484 val_dice_pos=0.4997 minutes=23.9692
+[pg_bl_bandaru_auxcls s4] ep11 cls=0.0233 seg=0.3107 aux_cls=0.0145 val_auroc=0.9438 val_sens95=0.7391 val_sens95_untreated=0.6129 val_dice_pos=0.4467 minutes=26.1488
+[pg_bl_bandaru_auxcls s4] ep12 cls=0.0140 seg=0.2961 aux_cls=0.0118 val_auroc=0.9411 val_sens95=0.7043 val_sens95_untreated=0.5806 val_dice_pos=0.4886 minutes=28.3182
+[pg_bl_bandaru_auxcls s4] ep13 cls=0.0092 seg=0.2767 aux_cls=0.0089 val_auroc=0.9414 val_sens95=0.7304 val_sens95_untreated=0.5484 val_dice_pos=0.4914 minutes=30.4931
+[pg_bl_bandaru_auxcls s4] ep14 cls=0.0072 seg=0.2729 aux_cls=0.0067 val_auroc=0.9459 val_sens95=0.7261 val_sens95_untreated=0.5806 val_dice_pos=0.4550 minutes=32.6674
+[pg_bl_bandaru_auxcls s4] ep15 cls=0.0053 seg=0.2639 aux_cls=0.0050 val_auroc=0.9493 val_sens95=0.7391 val_sens95_untreated=0.6129 val_dice_pos=0.4828 minutes=34.8427
+[pg_bl_bandaru_auxcls s4] ep16 cls=0.0039 seg=0.2561 aux_cls=0.0043 val_auroc=0.9469 val_sens95=0.7391 val_sens95_untreated=0.6129 val_dice_pos=0.4687 minutes=37.0280
+[pg_bl_bandaru_auxcls s4] ep17 cls=0.0033 seg=0.2514 aux_cls=0.0050 val_auroc=0.9464 val_sens95=0.7478 val_sens95_untreated=0.6129 val_dice_pos=0.4675 minutes=39.2135
+[pg_bl_bandaru_auxcls s4] ep18 cls=0.0044 seg=0.2468 aux_cls=0.0042 val_auroc=0.9457 val_sens95=0.7652 val_sens95_untreated=0.6774 val_dice_pos=0.4672 minutes=41.3921
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_bl_bandaru_auxcls s4] ep19 cls=0.0034 seg=0.2485 aux_cls=0.0046 val_auroc=0.9463 val_sens95=0.7652 val_sens95_untreated=0.6774 val_dice_pos=0.4723 minutes=43.5685
