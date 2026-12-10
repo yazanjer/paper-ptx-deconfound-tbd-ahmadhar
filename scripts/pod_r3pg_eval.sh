@@ -8,6 +8,9 @@ set -uo pipefail
 export GIT_TERMINAL_PROMPT=0 PYTHONPATH=.
 GH_REPO=${GH_REPO:-yazanjer/paper-ptx-deconfound-tbd-ahmadhar}; export GH_REPO
 MAX_HOURS=${MAX_HOURS:-2}; OUT_BRANCH=r/pg_eval
+Z=https://zenodo.org
+PTX_URL=${PTX_URL:-$Z/api/records/8266529/files/PTX-498-v2-fix.zip/content,$Z/records/8266529/files/PTX-498-v2-fix.zip?download=1}
+NIH_COHORT_URL=${NIH_COHORT_URL:-$Z/api/records/22839698/files/Pneumothorax_Zenodo_READY_v1.0.0.zip/content,$Z/records/22839698/files/Pneumothorax_Zenodo_READY_v1.0.0.zip?download=1}
 WS=/workspace; RAW=$WS/raw; DATA=$WS/data; R=$WS/r3code; LOG=$WS/r3eval.log
 mkdir -p $RAW $DATA; exec > >(tee -a $LOG) 2>&1
 echo "=== r3 eval start $(date -u) pod=${RUNPOD_POD_ID:-local} max=${MAX_HOURS}h"
@@ -15,7 +18,28 @@ echo "=== r3 eval start $(date -u) pod=${RUNPOD_POD_ID:-local} max=${MAX_HOURS}h
 push() { ( cd $R && mkdir -p results/r3 && cp $LOG results/r3/pod_log_eval.txt && git add -f results/r3; git add results/runs_pg 2>/dev/null; \
   { git diff --cached --quiet || git commit -qm "r3 eval: $1"; } && git push -qf origin HEAD:refs/heads/$OUT_BRANCH && echo "pushed: $1" ) || echo "push failed"; }
 stopnow() { echo "=== stop: $1 $(date -u)"; echo "$1" > $R/results/r3/STATUS_eval; push "final: $1"; sleep 60; runpodctl stop pod "$RUNPOD_POD_ID"; sleep infinity; }
-get() { for i in 1 2 3 4 5; do curl -sL -o "$2" "$1" && python -c "import zipfile,sys; sys.exit(0 if zipfile.is_zipfile(sys.argv[1]) else 1)" "$2" && return 0; sleep 30; done; return 1; }
+get() {  # python-requests download; tries each URL in turn (Zenodo answered curl from the training pods with 403)
+  python - "$2" $1 <<'PY'
+import sys, time, zipfile, requests
+out, urls = sys.argv[1], sys.argv[2].split(",")
+for attempt in range(4):
+    for u in urls:
+        try:
+            with requests.get(u, stream=True, timeout=120, headers={"User-Agent": "python-requests/2.32"}) as r:
+                print("GET", u, r.status_code, flush=True)
+                if r.status_code != 200:
+                    continue
+                with open(out, "wb") as f:
+                    for c in r.iter_content(1 << 22):
+                        f.write(c)
+            if zipfile.is_zipfile(out):
+                sys.exit(0)
+        except Exception as e:
+            print("error", u, repr(e)[:200], flush=True)
+    time.sleep(60)
+sys.exit(1)
+PY
+}
 unz() { python -c "import zipfile,sys; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])" "$1" "$2"; }
 cd $R && git checkout -q -B r3-eval && mkdir -p results/r3 results/runs_pg
 [ "$(sha256sum AMENDMENT_R3.md | cut -d' ' -f1)" = "$(cat results/amendment_r3_hash.txt)" ] || stopnow "amendment hash mismatch"
