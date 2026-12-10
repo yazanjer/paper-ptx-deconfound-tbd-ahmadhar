@@ -301,3 +301,19 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 /usr/local/lib/python3.11/dist-packages/torch/optim/lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   warnings.warn(
 [pg_bl_unet_r34_kaggle s0] ep0 cls=0.8087 seg=1.5235 val_auroc=0.8262 val_sens95=0.3826 val_sens95_untreated=0.0000 val_dice_pos=0.0698 minutes=1.2826
+pushed: progress 16:02
+[pg_bl_unet_r34_kaggle s0] ep1 cls=0.5535 seg=1.0235 val_auroc=0.8423 val_sens95=0.4304 val_sens95_untreated=0.0000 val_dice_pos=0.1222 minutes=2.5627
+[pg_bl_unet_r34_kaggle s0] ep2 cls=0.5131 seg=0.9054 val_auroc=0.8638 val_sens95=0.3913 val_sens95_untreated=0.1290 val_dice_pos=0.3136 minutes=3.8440
+[pg_bl_unet_r34_kaggle s0] ep3 cls=0.4607 seg=0.7787 val_auroc=0.9053 val_sens95=0.6043 val_sens95_untreated=0.1613 val_dice_pos=0.2492 minutes=5.1234
+[pg_bl_unet_r34_kaggle s0] ep4 cls=0.4257 seg=0.7176 val_auroc=0.8996 val_sens95=0.5217 val_sens95_untreated=0.0645 val_dice_pos=0.3857 minutes=6.4046
+[pg_bl_unet_r34_kaggle s0] ep5 cls=0.3793 seg=0.6771 val_auroc=0.9305 val_sens95=0.6435 val_sens95_untreated=0.2258 val_dice_pos=0.3316 minutes=7.6925
+[pg_bl_unet_r34_kaggle s0] ep6 cls=0.3547 seg=0.6456 val_auroc=0.9353 val_sens95=0.6739 val_sens95_untreated=0.3226 val_dice_pos=0.3995 minutes=8.9722
+[pg_bl_unet_r34_kaggle s0] ep7 cls=0.3445 seg=0.6207 val_auroc=0.9144 val_sens95=0.5739 val_sens95_untreated=0.3548 val_dice_pos=0.4318 minutes=10.2520
+[pg_bl_unet_r34_kaggle s0] ep8 cls=0.3100 seg=0.5979 val_auroc=0.9328 val_sens95=0.6217 val_sens95_untreated=0.2903 val_dice_pos=0.4580 minutes=11.5320
+[pg_bl_unet_r34_kaggle s0] ep9 cls=0.2876 seg=0.5755 val_auroc=0.9178 val_sens95=0.6174 val_sens95_untreated=0.3226 val_dice_pos=0.4248 minutes=12.8103
+[pg_bl_unet_r34_kaggle s0] ep10 cls=0.2895 seg=0.5625 val_auroc=0.9355 val_sens95=0.6000 val_sens95_untreated=0.3226 val_dice_pos=0.4696 minutes=14.0938
+[pg_bl_unet_r34_kaggle s0] ep11 cls=0.2470 seg=0.5518 val_auroc=0.9395 val_sens95=0.7261 val_sens95_untreated=0.5161 val_dice_pos=0.5031 minutes=15.3709
+[pg_bl_unet_r34_kaggle s0] ep12 cls=0.2375 seg=0.5383 val_auroc=0.9325 val_sens95=0.6652 val_sens95_untreated=0.3226 val_dice_pos=0.4364 minutes=16.6560
+[pg_bl_unet_r34_kaggle s0] ep13 cls=0.2039 seg=0.5201 val_auroc=0.9432 val_sens95=0.6913 val_sens95_untreated=0.5161 val_dice_pos=0.4602 minutes=17.9338
+[pg_bl_unet_r34_kaggle s0] ep14 cls=0.1844 seg=0.5099 val_auroc=0.9330 val_sens95=0.6522 val_sens95_untreated=0.3871 val_dice_pos=0.4683 minutes=19.2121
+[pg_bl_unet_r34_kaggle s0] ep15 cls=0.1818 seg=0.5018 val_auroc=0.9353 val_sens95=0.6913 val_sens95_untreated=0.4839 val_dice_pos=0.4622 minutes=20.4922
