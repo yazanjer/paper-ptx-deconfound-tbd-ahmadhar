@@ -65,3 +65,12 @@ pushed: progress 10:01
 external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 == [pg_d] pg_bl_raddino_ft seed 2
+pushed: progress 10:22
+[pg_bl_raddino_ft s2] ep0 cls=0.5034 val_auroc=0.9317 val_sens95=0.6130 val_sens95_untreated=0.5484 minutes=2.4224
+[pg_bl_raddino_ft s2] ep1 cls=0.3022 val_auroc=0.9411 val_sens95=0.7000 val_sens95_untreated=0.6774 minutes=4.8514
+[pg_bl_raddino_ft s2] ep2 cls=0.2207 val_auroc=0.9376 val_sens95=0.6609 val_sens95_untreated=0.5484 minutes=7.2775
+[pg_bl_raddino_ft s2] ep3 cls=0.1583 val_auroc=0.9456 val_sens95=0.7478 val_sens95_untreated=0.5806 minutes=9.6958
+[pg_bl_raddino_ft s2] ep4 cls=0.1243 val_auroc=0.9390 val_sens95=0.7000 val_sens95_untreated=0.5484 minutes=12.1109
+[pg_bl_raddino_ft s2] ep5 cls=0.0980 val_auroc=0.9330 val_sens95=0.6609 val_sens95_untreated=0.5161 minutes=14.5244
+[pg_bl_raddino_ft s2] ep6 cls=0.0652 val_auroc=0.9302 val_sens95=0.6217 val_sens95_untreated=0.5484 minutes=16.9364
+[pg_bl_raddino_ft s2] ep7 cls=0.0494 val_auroc=0.9392 val_sens95=0.6739 val_sens95_untreated=0.5484 minutes=19.3464
