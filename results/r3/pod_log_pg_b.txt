@@ -199,3 +199,18 @@ pushed: progress 13:22
 [pg_base s1] ep13 cls=0.0118 seg=0.2837 val_auroc=0.9452 val_sens95=0.7000 val_sens95_untreated=0.5161 val_dice_pos=0.4947 minutes=30.2931
 [pg_base s1] ep14 cls=0.0070 seg=0.2767 val_auroc=0.9397 val_sens95=0.7217 val_sens95_untreated=0.6129 val_dice_pos=0.4663 minutes=32.4491
 [pg_base s1] ep15 cls=0.0075 seg=0.2660 val_auroc=0.9435 val_sens95=0.7130 val_sens95_untreated=0.5484 val_dice_pos=0.4565 minutes=34.6098
+pushed: progress 13:42
+[pg_base s1] ep16 cls=0.0129 seg=0.2645 val_auroc=0.9445 val_sens95=0.7348 val_sens95_untreated=0.4839 val_dice_pos=0.4710 minutes=36.7596
+[pg_base s1] ep17 cls=0.0047 seg=0.2509 val_auroc=0.9436 val_sens95=0.7261 val_sens95_untreated=0.5161 val_dice_pos=0.4588 minutes=38.9134
+[pg_base s1] ep18 cls=0.0049 seg=0.2494 val_auroc=0.9446 val_sens95=0.7217 val_sens95_untreated=0.5161 val_dice_pos=0.4575 minutes=41.0710
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_base s1] ep19 cls=0.0045 seg=0.2504 val_auroc=0.9446 val_sens95=0.7217 val_sens95_untreated=0.5161 val_dice_pos=0.4619 minutes=43.2399
+external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+== [pg_b] pg_base seed 2
+[pg_base s2] ep0 cls=0.4795 seg=0.9905 val_auroc=0.9050 val_sens95=0.5130 val_sens95_untreated=0.3226 val_dice_pos=0.0145 minutes=2.1708
+[pg_base s2] ep1 cls=0.3043 seg=0.6946 val_auroc=0.9458 val_sens95=0.7217 val_sens95_untreated=0.6129 val_dice_pos=0.5178 minutes=4.3377
+[pg_base s2] ep2 cls=0.2397 seg=0.6360 val_auroc=0.9455 val_sens95=0.6739 val_sens95_untreated=0.4839 val_dice_pos=0.4994 minutes=6.5023
+[pg_base s2] ep3 cls=0.1908 seg=0.6009 val_auroc=0.9264 val_sens95=0.5478 val_sens95_untreated=0.3226 val_dice_pos=0.4919 minutes=8.6625
+[pg_base s2] ep4 cls=0.1533 seg=0.5646 val_auroc=0.9199 val_sens95=0.5870 val_sens95_untreated=0.3871 val_dice_pos=0.5153 minutes=10.8270
