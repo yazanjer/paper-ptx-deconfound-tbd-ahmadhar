@@ -390,3 +390,7 @@ retry 8 https://zenodo.org/api/records/8266529/files/PTX-498-v2-fix.zip/content 
 retry 9 https://zenodo.org/api/records/8266529/files/PTX-498-v2-fix.zip/content (HTTP 403,           <html>          <head><title>403 Forbidden</title></head>          <body style="max-width: 600px; margin: 40px auto; padding: 0 20px; line-height: 1.6;">          <h1>403 Forbidden</h1>)
 retry 10 https://zenodo.org/api/records/8266529/files/PTX-498-v2-fix.zip/content (HTTP 403,           <html>          <head><title>403 Forbidden</title></head>          <body style="max-width: 600px; margin: 40px auto; padding: 0 20px; line-height: 1.6;">          <h1>403 Forbidden</h1>)
 retry 11 https://zenodo.org/api/records/8266529/files/PTX-498-v2-fix.zip/content (HTTP 403,           <html>          <head><title>403 Forbidden</title></head>          <body style="max-width: 600px; margin: 40px auto; padding: 0 20px; line-height: 1.6;">          <h1>403 Forbidden</h1>)
+pushed: progress 17:02
+retry 12 https://zenodo.org/api/records/8266529/files/PTX-498-v2-fix.zip/content (HTTP 403,           <html>          <head><title>403 Forbidden</title></head>          <body style="max-width: 600px; margin: 40px auto; padding: 0 20px; line-height: 1.6;">          <h1>403 Forbidden</h1>)
+WARN external data unavailable; weights are on release weights-r3pg for a later evaluation pod
+=== stop: complete (0 runs with external predictions) Thu Dec 10 17:06:04 UTC 2026
