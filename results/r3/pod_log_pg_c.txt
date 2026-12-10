@@ -244,3 +244,13 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 == [pg_c] pg_bl_bandaru_auxcls seed 3
 [pg_bl_bandaru_auxcls s3] ep0 cls=0.4765 seg=1.1218 aux_cls=0.1583 val_auroc=0.9111 val_sens95=0.5565 val_sens95_untreated=0.2258 val_dice_pos=0.3695 minutes=2.1934
 [pg_bl_bandaru_auxcls s3] ep1 cls=0.3243 seg=0.5918 aux_cls=0.0839 val_auroc=0.9127 val_sens95=0.5783 val_sens95_untreated=0.4516 val_dice_pos=0.5023 minutes=4.3746
+pushed: progress 14:42
+[pg_bl_bandaru_auxcls s3] ep2 cls=0.2440 seg=0.4974 aux_cls=0.0628 val_auroc=0.9422 val_sens95=0.7217 val_sens95_untreated=0.5484 val_dice_pos=0.5102 minutes=6.5581
+[pg_bl_bandaru_auxcls s3] ep3 cls=0.1899 seg=0.4664 aux_cls=0.0556 val_auroc=0.9397 val_sens95=0.6913 val_sens95_untreated=0.5161 val_dice_pos=0.4503 minutes=8.7389
+[pg_bl_bandaru_auxcls s3] ep4 cls=0.1576 seg=0.4390 aux_cls=0.0471 val_auroc=0.9252 val_sens95=0.5913 val_sens95_untreated=0.4516 val_dice_pos=0.4734 minutes=10.9181
+[pg_bl_bandaru_auxcls s3] ep5 cls=0.1189 seg=0.4119 aux_cls=0.0430 val_auroc=0.9361 val_sens95=0.6783 val_sens95_untreated=0.5484 val_dice_pos=0.5236 minutes=13.0836
+[pg_bl_bandaru_auxcls s3] ep6 cls=0.0946 seg=0.3960 aux_cls=0.0330 val_auroc=0.9397 val_sens95=0.6174 val_sens95_untreated=0.3871 val_dice_pos=0.5006 minutes=15.2520
+[pg_bl_bandaru_auxcls s3] ep7 cls=0.0727 seg=0.3755 aux_cls=0.0334 val_auroc=0.9310 val_sens95=0.5739 val_sens95_untreated=0.3548 val_dice_pos=0.4858 minutes=17.4279
+[pg_bl_bandaru_auxcls s3] ep8 cls=0.0615 seg=0.3602 aux_cls=0.0242 val_auroc=0.9439 val_sens95=0.6870 val_sens95_untreated=0.4839 val_dice_pos=0.5025 minutes=19.6009
+[pg_bl_bandaru_auxcls s3] ep9 cls=0.0356 seg=0.3343 aux_cls=0.0202 val_auroc=0.9380 val_sens95=0.6957 val_sens95_untreated=0.5161 val_dice_pos=0.5076 minutes=21.7710
+[pg_bl_bandaru_auxcls s3] ep10 cls=0.0298 seg=0.3244 aux_cls=0.0204 val_auroc=0.9464 val_sens95=0.7000 val_sens95_untreated=0.5484 val_dice_pos=0.5291 minutes=23.9421
