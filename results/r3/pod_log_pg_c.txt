@@ -31,3 +31,20 @@ pushed: progress 09:01
 [pg_bl_groupdro s0] ep14 cls=0.0398 seg=0.3918 val_auroc=0.9277 val_sens95=0.7391 val_sens95_untreated=0.6774 val_dice_pos=0.4547 minutes=32.8854
 [pg_bl_groupdro s0] ep15 cls=0.0343 seg=0.3821 val_auroc=0.9198 val_sens95=0.6957 val_sens95_untreated=0.6129 val_dice_pos=0.4494 minutes=35.0757
 [pg_bl_groupdro s0] ep16 cls=0.0296 seg=0.3787 val_auroc=0.9258 val_sens95=0.7304 val_sens95_untreated=0.6452 val_dice_pos=0.4477 minutes=37.2593
+pushed: progress 09:21
+[pg_bl_groupdro s0] ep17 cls=0.0286 seg=0.3696 val_auroc=0.9256 val_sens95=0.7130 val_sens95_untreated=0.6129 val_dice_pos=0.4597 minutes=39.4491
+[pg_bl_groupdro s0] ep18 cls=0.0297 seg=0.3726 val_auroc=0.9203 val_sens95=0.7043 val_sens95_untreated=0.5806 val_dice_pos=0.4460 minutes=41.6419
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_bl_groupdro s0] ep19 cls=0.0231 seg=0.3727 val_auroc=0.9223 val_sens95=0.7043 val_sens95_untreated=0.5806 val_dice_pos=0.4542 minutes=43.8215
+external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+== [pg_c] pg_bl_groupdro seed 1
+/usr/local/lib/python3.11/dist-packages/torch/optim/lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[pg_bl_groupdro s1] ep0 cls=0.8460 seg=1.3666 val_auroc=0.8709 val_sens95=0.3870 val_sens95_untreated=0.0645 val_dice_pos=0.0741 minutes=2.2094
+[pg_bl_groupdro s1] ep1 cls=0.4034 seg=0.9015 val_auroc=0.9149 val_sens95=0.6435 val_sens95_untreated=0.5161 val_dice_pos=0.3380 minutes=4.4050
+[pg_bl_groupdro s1] ep2 cls=0.3199 seg=0.6768 val_auroc=0.9288 val_sens95=0.7174 val_sens95_untreated=0.6129 val_dice_pos=0.4549 minutes=6.6035
+[pg_bl_groupdro s1] ep3 cls=0.3012 seg=0.6051 val_auroc=0.9395 val_sens95=0.6087 val_sens95_untreated=0.4516 val_dice_pos=0.4698 minutes=8.8022
+[pg_bl_groupdro s1] ep4 cls=0.2463 seg=0.5607 val_auroc=0.9474 val_sens95=0.7478 val_sens95_untreated=0.6452 val_dice_pos=0.5092 minutes=11.0005
+[pg_bl_groupdro s1] ep5 cls=0.2302 seg=0.5308 val_auroc=0.9276 val_sens95=0.6652 val_sens95_untreated=0.5484 val_dice_pos=0.4316 minutes=13.1988
