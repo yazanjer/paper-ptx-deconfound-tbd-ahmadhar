@@ -362,3 +362,18 @@ pushed: progress 16:02
 external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 queue finished
+pushed: progress 16:22
+13 weight files
+pg_bl_raddino_ft__seed0.pt 201
+pg_bl_raddino_ft__seed1.pt 201
+pg_bl_raddino_ft__seed2.pt 201
+pg_bl_raddino_ft__seed3.pt 201
+pg_bl_raddino_ft__seed4.pt 201
+pg_bl_raddino_probe__seed0.pt 201
+pg_bl_raddino_probe__seed1.pt 201
+pg_bl_raddino_probe__seed2.pt 201
+pg_bl_raddino_probe__seed3.pt 201
+pg_bl_raddino_probe__seed4.pt 201
+pg_sens_lambda001__seed0.pt 201
+pg_sens_lambda001__seed1.pt 201
+pg_sens_lambda001__seed2.pt 201
