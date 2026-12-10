@@ -66,6 +66,7 @@ PY
 [ -f ~/.kaggle/access_token ] && export KAGGLE_API_TOKEN="$(cat ~/.kaggle/access_token)"
 get "$PTX_URL" $RAW/ptx498.zip && unz $RAW/ptx498.zip $RAW/ptx498 && python -m ptx.data.prepare ptx498 --raw $RAW/ptx498 --out $DATA || stopnow "ptx498"
 get "$NIH_COHORT_URL" $RAW/nih_cohort.zip && unz $RAW/nih_cohort.zip $RAW/nih_cohort || stopnow "nih cohort"
+python scripts/r3_fetch_nih_box.py --raw $RAW/nih --splits splits_pg --split test || echo "box fetch failed"
 python scripts/r1_fetch_nih.py --raw $RAW/nih --splits splits_pg --split test || stopnow "nih fetch"
 python -m ptx.data.prepare nih --raw $RAW/nih --cohort $RAW/nih_cohort --out $DATA || stopnow "nih prepare"
 python - <<PY
