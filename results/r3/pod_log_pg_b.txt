@@ -124,3 +124,13 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 /usr/local/lib/python3.11/dist-packages/torch/optim/lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   warnings.warn(
 [pg_no_c4 s4] ep0 cls=0.4679 seg=1.1553 adv=0.5367 val_auroc=0.9076 val_sens95=0.5652 val_sens95_untreated=0.3548 val_dice_pos=0.4183 minutes=2.2012
+pushed: progress 11:41
+[pg_no_c4 s4] ep1 cls=0.3289 seg=0.6102 adv=0.5454 val_auroc=0.9127 val_sens95=0.4913 val_sens95_untreated=0.0323 val_dice_pos=0.5322 minutes=4.3866
+[pg_no_c4 s4] ep2 cls=0.2580 seg=0.5047 adv=0.5508 val_auroc=0.9414 val_sens95=0.6174 val_sens95_untreated=0.4839 val_dice_pos=0.5239 minutes=6.5694
+[pg_no_c4 s4] ep3 cls=0.1919 seg=0.4597 adv=0.5473 val_auroc=0.9395 val_sens95=0.6391 val_sens95_untreated=0.4194 val_dice_pos=0.5283 minutes=8.7546
+[pg_no_c4 s4] ep4 cls=0.1562 seg=0.4388 adv=0.5490 val_auroc=0.9286 val_sens95=0.6739 val_sens95_untreated=0.4516 val_dice_pos=0.5133 minutes=10.9334
+[pg_no_c4 s4] ep5 cls=0.1302 seg=0.4164 adv=0.5633 val_auroc=0.9417 val_sens95=0.6478 val_sens95_untreated=0.5806 val_dice_pos=0.5146 minutes=13.1177
+[pg_no_c4 s4] ep6 cls=0.0860 seg=0.3910 adv=0.5604 val_auroc=0.9340 val_sens95=0.5957 val_sens95_untreated=0.5161 val_dice_pos=0.5006 minutes=15.2965
+[pg_no_c4 s4] ep7 cls=0.0708 seg=0.3767 adv=0.5742 val_auroc=0.9406 val_sens95=0.6739 val_sens95_untreated=0.4194 val_dice_pos=0.4568 minutes=17.4726
+[pg_no_c4 s4] ep8 cls=0.0551 seg=0.3595 adv=0.5644 val_auroc=0.9199 val_sens95=0.6217 val_sens95_untreated=0.5161 val_dice_pos=0.5156 minutes=19.6582
+[pg_no_c4 s4] ep9 cls=0.0438 seg=0.3367 adv=0.5919 val_auroc=0.9353 val_sens95=0.6043 val_sens95_untreated=0.4516 val_dice_pos=0.5076 minutes=21.8384
