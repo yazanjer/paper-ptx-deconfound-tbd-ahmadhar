@@ -203,3 +203,32 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 [pg_bl_raddino_probe s2] ep1 cls=0.3819 val_auroc=0.9242 val_sens95=0.5826 val_sens95_untreated=0.2903 minutes=1.6645
 [pg_bl_raddino_probe s2] ep2 cls=0.3377 val_auroc=0.9239 val_sens95=0.6000 val_sens95_untreated=0.3226 minutes=2.4930
 [pg_bl_raddino_probe s2] ep3 cls=0.3291 val_auroc=0.9250 val_sens95=0.5957 val_sens95_untreated=0.3548 minutes=3.3170
+pushed: progress 13:22
+[pg_bl_raddino_probe s2] ep4 cls=0.3168 val_auroc=0.9260 val_sens95=0.5826 val_sens95_untreated=0.3226 minutes=4.1499
+[pg_bl_raddino_probe s2] ep5 cls=0.3262 val_auroc=0.9248 val_sens95=0.5957 val_sens95_untreated=0.3548 minutes=4.9772
+[pg_bl_raddino_probe s2] ep6 cls=0.2953 val_auroc=0.9252 val_sens95=0.5826 val_sens95_untreated=0.4194 minutes=5.8018
+[pg_bl_raddino_probe s2] ep7 cls=0.3010 val_auroc=0.9245 val_sens95=0.5913 val_sens95_untreated=0.4194 minutes=6.6319
+[pg_bl_raddino_probe s2] ep8 cls=0.3051 val_auroc=0.9226 val_sens95=0.6000 val_sens95_untreated=0.4194 minutes=7.4569
+[pg_bl_raddino_probe s2] ep9 cls=0.3056 val_auroc=0.9240 val_sens95=0.5783 val_sens95_untreated=0.4194 minutes=8.2830
+[pg_bl_raddino_probe s2] ep10 cls=0.3011 val_auroc=0.9242 val_sens95=0.5696 val_sens95_untreated=0.3871 minutes=9.1067
+[pg_bl_raddino_probe s2] ep11 cls=0.2996 val_auroc=0.9211 val_sens95=0.5783 val_sens95_untreated=0.3871 minutes=9.9269
+[pg_bl_raddino_probe s2] ep12 cls=0.2960 val_auroc=0.9220 val_sens95=0.5739 val_sens95_untreated=0.3871 minutes=10.7521
+[pg_bl_raddino_probe s2] ep13 cls=0.2868 val_auroc=0.9218 val_sens95=0.5696 val_sens95_untreated=0.3548 minutes=11.5746
+[pg_bl_raddino_probe s2] ep14 cls=0.2920 val_auroc=0.9211 val_sens95=0.5739 val_sens95_untreated=0.3548 minutes=12.4025
+[pg_bl_raddino_probe s2] ep15 cls=0.2880 val_auroc=0.9215 val_sens95=0.5739 val_sens95_untreated=0.3548 minutes=13.2263
+[pg_bl_raddino_probe s2] ep16 cls=0.2917 val_auroc=0.9215 val_sens95=0.5739 val_sens95_untreated=0.3548 minutes=14.0535
+[pg_bl_raddino_probe s2] ep17 cls=0.2995 val_auroc=0.9215 val_sens95=0.5739 val_sens95_untreated=0.3548 minutes=14.8815
+[pg_bl_raddino_probe s2] ep18 cls=0.3018 val_auroc=0.9214 val_sens95=0.5739 val_sens95_untreated=0.3548 minutes=15.7078
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_bl_raddino_probe s2] ep19 cls=0.2959 val_auroc=0.9214 val_sens95=0.5739 val_sens95_untreated=0.3548 minutes=16.5330
+external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+== [pg_d] pg_bl_raddino_probe seed 3
+[pg_bl_raddino_probe s3] ep0 cls=0.5443 val_auroc=0.9192 val_sens95=0.5565 val_sens95_untreated=0.2903 minutes=0.8306
+[pg_bl_raddino_probe s3] ep1 cls=0.3716 val_auroc=0.9219 val_sens95=0.6043 val_sens95_untreated=0.3548 minutes=1.6642
+[pg_bl_raddino_probe s3] ep2 cls=0.3558 val_auroc=0.9205 val_sens95=0.5870 val_sens95_untreated=0.3548 minutes=2.4943
+[pg_bl_raddino_probe s3] ep3 cls=0.3382 val_auroc=0.9233 val_sens95=0.6478 val_sens95_untreated=0.4194 minutes=3.3172
+[pg_bl_raddino_probe s3] ep4 cls=0.3292 val_auroc=0.9254 val_sens95=0.6391 val_sens95_untreated=0.4839 minutes=4.1523
+[pg_bl_raddino_probe s3] ep5 cls=0.3214 val_auroc=0.9257 val_sens95=0.6435 val_sens95_untreated=0.5161 minutes=4.9874
+[pg_bl_raddino_probe s3] ep6 cls=0.3055 val_auroc=0.9244 val_sens95=0.6478 val_sens95_untreated=0.4516 minutes=5.8227
