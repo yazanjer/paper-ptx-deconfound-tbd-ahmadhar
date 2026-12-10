@@ -294,3 +294,14 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 == [pg_b] pg_bl_segformer_b2 seed 0
 /usr/local/lib/python3.11/dist-packages/torch/optim/lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   warnings.warn(
+pushed: progress 16:02
+[pg_bl_segformer_b2 s0] ep0 cls=0.5586 seg=1.1071 val_auroc=0.8964 val_sens95=0.6174 val_sens95_untreated=0.2258 val_dice_pos=0.1640 minutes=2.0275
+[pg_bl_segformer_b2 s0] ep1 cls=0.4664 seg=0.8111 val_auroc=0.9057 val_sens95=0.5609 val_sens95_untreated=0.2581 val_dice_pos=0.4023 minutes=4.0438
+[pg_bl_segformer_b2 s0] ep2 cls=0.3776 seg=0.6645 val_auroc=0.9312 val_sens95=0.6609 val_sens95_untreated=0.3226 val_dice_pos=0.4694 minutes=6.0603
+[pg_bl_segformer_b2 s0] ep3 cls=0.3433 seg=0.6249 val_auroc=0.9332 val_sens95=0.6435 val_sens95_untreated=0.3548 val_dice_pos=0.4823 minutes=8.0746
+[pg_bl_segformer_b2 s0] ep4 cls=0.3267 seg=0.5891 val_auroc=0.9347 val_sens95=0.6435 val_sens95_untreated=0.4194 val_dice_pos=0.4955 minutes=10.0804
+[pg_bl_segformer_b2 s0] ep5 cls=0.2726 seg=0.5486 val_auroc=0.9509 val_sens95=0.7609 val_sens95_untreated=0.6774 val_dice_pos=0.5075 minutes=12.0855
+[pg_bl_segformer_b2 s0] ep6 cls=0.2658 seg=0.5328 val_auroc=0.9424 val_sens95=0.6478 val_sens95_untreated=0.5161 val_dice_pos=0.5057 minutes=14.0877
+[pg_bl_segformer_b2 s0] ep7 cls=0.2366 seg=0.5099 val_auroc=0.9523 val_sens95=0.7522 val_sens95_untreated=0.6129 val_dice_pos=0.4868 minutes=16.0832
+[pg_bl_segformer_b2 s0] ep8 cls=0.2149 seg=0.4905 val_auroc=0.9562 val_sens95=0.7478 val_sens95_untreated=0.4839 val_dice_pos=0.4810 minutes=18.0802
+[pg_bl_segformer_b2 s0] ep9 cls=0.1862 seg=0.4729 val_auroc=0.9553 val_sens95=0.7304 val_sens95_untreated=0.5484 val_dice_pos=0.5029 minutes=20.0736
