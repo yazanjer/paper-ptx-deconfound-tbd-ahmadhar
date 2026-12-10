@@ -164,3 +164,14 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 [pg_bl_bandaru_auxcls s0] ep4 cls=0.1521 seg=0.4397 aux_cls=0.0425 val_auroc=0.9373 val_sens95=0.7261 val_sens95_untreated=0.5806 val_dice_pos=0.5027 minutes=10.9354
 [pg_bl_bandaru_auxcls s0] ep5 cls=0.1263 seg=0.4201 aux_cls=0.0413 val_auroc=0.9123 val_sens95=0.6043 val_sens95_untreated=0.4839 val_dice_pos=0.5060 minutes=13.1242
 [pg_bl_bandaru_auxcls s0] ep6 cls=0.0887 seg=0.3935 aux_cls=0.0367 val_auroc=0.9372 val_sens95=0.6870 val_sens95_untreated=0.5484 val_dice_pos=0.5194 minutes=15.3086
+pushed: progress 12:42
+[pg_bl_bandaru_auxcls s0] ep7 cls=0.0811 seg=0.3778 aux_cls=0.0301 val_auroc=0.9309 val_sens95=0.6522 val_sens95_untreated=0.5806 val_dice_pos=0.5073 minutes=17.4839
+[pg_bl_bandaru_auxcls s0] ep8 cls=0.0517 seg=0.3690 aux_cls=0.0240 val_auroc=0.9404 val_sens95=0.6696 val_sens95_untreated=0.4516 val_dice_pos=0.4952 minutes=19.6620
+[pg_bl_bandaru_auxcls s0] ep9 cls=0.0400 seg=0.3434 aux_cls=0.0214 val_auroc=0.9438 val_sens95=0.7087 val_sens95_untreated=0.6129 val_dice_pos=0.4793 minutes=21.8423
+[pg_bl_bandaru_auxcls s0] ep10 cls=0.0305 seg=0.3288 aux_cls=0.0161 val_auroc=0.9486 val_sens95=0.7304 val_sens95_untreated=0.4839 val_dice_pos=0.5028 minutes=24.0173
+[pg_bl_bandaru_auxcls s0] ep11 cls=0.0242 seg=0.3111 aux_cls=0.0138 val_auroc=0.9416 val_sens95=0.7174 val_sens95_untreated=0.5161 val_dice_pos=0.5004 minutes=26.1932
+[pg_bl_bandaru_auxcls s0] ep12 cls=0.0131 seg=0.2959 aux_cls=0.0129 val_auroc=0.9421 val_sens95=0.6696 val_sens95_untreated=0.4516 val_dice_pos=0.4743 minutes=28.3689
+[pg_bl_bandaru_auxcls s0] ep13 cls=0.0210 seg=0.2842 aux_cls=0.0080 val_auroc=0.9368 val_sens95=0.7087 val_sens95_untreated=0.6129 val_dice_pos=0.4781 minutes=30.5465
+[pg_bl_bandaru_auxcls s0] ep14 cls=0.0087 seg=0.2685 aux_cls=0.0082 val_auroc=0.9432 val_sens95=0.7000 val_sens95_untreated=0.5484 val_dice_pos=0.4852 minutes=32.7288
+[pg_bl_bandaru_auxcls s0] ep15 cls=0.0061 seg=0.2695 aux_cls=0.0055 val_auroc=0.9455 val_sens95=0.7217 val_sens95_untreated=0.5484 val_dice_pos=0.4784 minutes=34.9111
+[pg_bl_bandaru_auxcls s0] ep16 cls=0.0052 seg=0.2544 aux_cls=0.0051 val_auroc=0.9435 val_sens95=0.7130 val_sens95_untreated=0.5806 val_dice_pos=0.4554 minutes=37.0858
