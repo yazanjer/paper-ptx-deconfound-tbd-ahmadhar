@@ -363,3 +363,33 @@ pushed: progress 17:22
 [pg_bl_segformer_b2 s2] ep7 cls=0.2442 seg=0.5336 val_auroc=0.9559 val_sens95=0.7913 val_sens95_untreated=0.6129 val_dice_pos=0.5151 minutes=16.0051
 [pg_bl_segformer_b2 s2] ep8 cls=0.2265 seg=0.5136 val_auroc=0.9570 val_sens95=0.7783 val_sens95_untreated=0.6774 val_dice_pos=0.5415 minutes=18.0104
 [pg_bl_segformer_b2 s2] ep9 cls=0.1958 seg=0.4865 val_auroc=0.9547 val_sens95=0.7565 val_sens95_untreated=0.6129 val_dice_pos=0.4786 minutes=20.0194
+pushed: progress 17:42
+[pg_bl_segformer_b2 s2] ep10 cls=0.1834 seg=0.4713 val_auroc=0.9558 val_sens95=0.7957 val_sens95_untreated=0.6774 val_dice_pos=0.5177 minutes=22.0280
+[pg_bl_segformer_b2 s2] ep11 cls=0.1547 seg=0.4541 val_auroc=0.9525 val_sens95=0.7522 val_sens95_untreated=0.7419 val_dice_pos=0.5406 minutes=24.0401
+[pg_bl_segformer_b2 s2] ep12 cls=0.1326 seg=0.4399 val_auroc=0.9564 val_sens95=0.7609 val_sens95_untreated=0.6774 val_dice_pos=0.5399 minutes=26.0555
+[pg_bl_segformer_b2 s2] ep13 cls=0.1182 seg=0.4262 val_auroc=0.9542 val_sens95=0.7870 val_sens95_untreated=0.7742 val_dice_pos=0.5364 minutes=28.0548
+[pg_bl_segformer_b2 s2] ep14 cls=0.0968 seg=0.4162 val_auroc=0.9548 val_sens95=0.7478 val_sens95_untreated=0.7419 val_dice_pos=0.5320 minutes=30.0627
+[pg_bl_segformer_b2 s2] ep15 cls=0.0812 seg=0.4039 val_auroc=0.9549 val_sens95=0.7522 val_sens95_untreated=0.7419 val_dice_pos=0.5180 minutes=32.0699
+[pg_bl_segformer_b2 s2] ep16 cls=0.0777 seg=0.3989 val_auroc=0.9542 val_sens95=0.7435 val_sens95_untreated=0.7097 val_dice_pos=0.5200 minutes=34.0748
+[pg_bl_segformer_b2 s2] ep17 cls=0.0715 seg=0.3971 val_auroc=0.9549 val_sens95=0.7565 val_sens95_untreated=0.7097 val_dice_pos=0.5278 minutes=36.0855
+[pg_bl_segformer_b2 s2] ep18 cls=0.0603 seg=0.3872 val_auroc=0.9559 val_sens95=0.7783 val_sens95_untreated=0.7742 val_dice_pos=0.5186 minutes=38.0911
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_bl_segformer_b2 s2] ep19 cls=0.0585 seg=0.3871 val_auroc=0.9559 val_sens95=0.7783 val_sens95_untreated=0.7742 val_dice_pos=0.5187 minutes=40.1006
+external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+queue finished
+13 weight files
+pg_base__seed0.pt 201
+pg_base__seed1.pt 201
+pg_base__seed2.pt 201
+pg_base__seed3.pt 201
+pg_base__seed4.pt 201
+pg_bl_segformer_b2__seed0.pt 201
+pg_bl_segformer_b2__seed1.pt 201
+pg_bl_segformer_b2__seed2.pt 201
+pg_no_c4__seed0.pt 201
+pg_no_c4__seed1.pt 201
+pg_no_c4__seed2.pt 201
+pg_no_c4__seed3.pt 201
+pg_no_c4__seed4.pt 201
