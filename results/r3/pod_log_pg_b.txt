@@ -214,3 +214,13 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 [pg_base s2] ep2 cls=0.2397 seg=0.6360 val_auroc=0.9455 val_sens95=0.6739 val_sens95_untreated=0.4839 val_dice_pos=0.4994 minutes=6.5023
 [pg_base s2] ep3 cls=0.1908 seg=0.6009 val_auroc=0.9264 val_sens95=0.5478 val_sens95_untreated=0.3226 val_dice_pos=0.4919 minutes=8.6625
 [pg_base s2] ep4 cls=0.1533 seg=0.5646 val_auroc=0.9199 val_sens95=0.5870 val_sens95_untreated=0.3871 val_dice_pos=0.5153 minutes=10.8270
+pushed: progress 14:02
+[pg_base s2] ep5 cls=0.1149 seg=0.5359 val_auroc=0.9317 val_sens95=0.5913 val_sens95_untreated=0.4194 val_dice_pos=0.5034 minutes=12.9906
+[pg_base s2] ep6 cls=0.0974 seg=0.5142 val_auroc=0.9259 val_sens95=0.6000 val_sens95_untreated=0.3548 val_dice_pos=0.4949 minutes=15.1510
+[pg_base s2] ep7 cls=0.0693 seg=0.4879 val_auroc=0.9303 val_sens95=0.7130 val_sens95_untreated=0.6452 val_dice_pos=0.4994 minutes=17.3069
+[pg_base s2] ep8 cls=0.0484 seg=0.4665 val_auroc=0.9304 val_sens95=0.6391 val_sens95_untreated=0.5161 val_dice_pos=0.5447 minutes=19.4815
+[pg_base s2] ep9 cls=0.0393 seg=0.4474 val_auroc=0.9434 val_sens95=0.7130 val_sens95_untreated=0.5161 val_dice_pos=0.5297 minutes=21.6439
+[pg_base s2] ep10 cls=0.0266 seg=0.4295 val_auroc=0.9390 val_sens95=0.6217 val_sens95_untreated=0.4516 val_dice_pos=0.5113 minutes=23.8068
+[pg_base s2] ep11 cls=0.0200 seg=0.4050 val_auroc=0.9430 val_sens95=0.6435 val_sens95_untreated=0.4839 val_dice_pos=0.4905 minutes=25.9652
+[pg_base s2] ep12 cls=0.0171 seg=0.3881 val_auroc=0.9392 val_sens95=0.6522 val_sens95_untreated=0.5161 val_dice_pos=0.4842 minutes=28.1226
+[pg_base s2] ep13 cls=0.0102 seg=0.3751 val_auroc=0.9348 val_sens95=0.6609 val_sens95_untreated=0.5161 val_dice_pos=0.5047 minutes=30.2878
