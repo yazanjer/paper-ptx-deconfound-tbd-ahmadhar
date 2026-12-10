@@ -98,3 +98,12 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 [pg_bl_raddino_ft s3] ep2 cls=0.2482 val_auroc=0.9366 val_sens95=0.6261 val_sens95_untreated=0.4839 minutes=7.2575
 [pg_bl_raddino_ft s3] ep3 cls=0.1891 val_auroc=0.9369 val_sens95=0.5739 val_sens95_untreated=0.3226 minutes=9.6795
 [pg_bl_raddino_ft s3] ep4 cls=0.1419 val_auroc=0.9372 val_sens95=0.6478 val_sens95_untreated=0.3871 minutes=12.1002
+pushed: progress 11:22
+[pg_bl_raddino_ft s3] ep5 cls=0.1071 val_auroc=0.9269 val_sens95=0.5435 val_sens95_untreated=0.2903 minutes=14.5144
+[pg_bl_raddino_ft s3] ep6 cls=0.0830 val_auroc=0.9371 val_sens95=0.6174 val_sens95_untreated=0.5161 minutes=16.9243
+[pg_bl_raddino_ft s3] ep7 cls=0.0707 val_auroc=0.9317 val_sens95=0.6478 val_sens95_untreated=0.4839 minutes=19.3413
+[pg_bl_raddino_ft s3] ep8 cls=0.0487 val_auroc=0.9323 val_sens95=0.5522 val_sens95_untreated=0.3226 minutes=21.7484
+[pg_bl_raddino_ft s3] ep9 cls=0.0368 val_auroc=0.9369 val_sens95=0.5913 val_sens95_untreated=0.4194 minutes=24.1562
+[pg_bl_raddino_ft s3] ep10 cls=0.0293 val_auroc=0.9354 val_sens95=0.6043 val_sens95_untreated=0.3548 minutes=26.5650
+[pg_bl_raddino_ft s3] ep11 cls=0.0214 val_auroc=0.9390 val_sens95=0.6609 val_sens95_untreated=0.4194 minutes=28.9719
+[pg_bl_raddino_ft s3] ep12 cls=0.0204 val_auroc=0.9344 val_sens95=0.6435 val_sens95_untreated=0.3226 minutes=31.3724
