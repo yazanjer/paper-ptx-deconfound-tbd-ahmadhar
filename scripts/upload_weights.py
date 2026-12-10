@@ -11,7 +11,7 @@ from pathlib import Path
 
 import requests
 
-REPO = "yazanjer/ptx-deconfound"
+REPO = os.environ.get("GH_REPO", "yazanjer/ptx-deconfound")
 ap = argparse.ArgumentParser()
 ap.add_argument("--runs", type=Path, default=Path("results/runs"))
 ap.add_argument("--only", nargs="*")

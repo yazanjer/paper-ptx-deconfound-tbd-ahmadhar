@@ -1,0 +1,3 @@
+base: pb_bl_bandaru_auxcls.yaml
+name: pg_bl_bandaru_auxcls
+data: {splits: splits_pg}
