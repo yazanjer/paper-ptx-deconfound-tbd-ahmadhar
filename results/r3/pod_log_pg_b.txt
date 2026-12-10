@@ -161,3 +161,14 @@ pushed: progress 12:22
 [pg_base s0] ep5 cls=0.1201 seg=0.4159 val_auroc=0.9479 val_sens95=0.7217 val_sens95_untreated=0.5806 val_dice_pos=0.5143 minutes=12.9976
 [pg_base s0] ep6 cls=0.0927 seg=0.3938 val_auroc=0.9382 val_sens95=0.6478 val_sens95_untreated=0.4839 val_dice_pos=0.5346 minutes=15.1743
 [pg_base s0] ep7 cls=0.0635 seg=0.3712 val_auroc=0.9336 val_sens95=0.6217 val_sens95_untreated=0.5806 val_dice_pos=0.5005 minutes=17.3300
+pushed: progress 12:42
+[pg_base s0] ep8 cls=0.0520 seg=0.3656 val_auroc=0.9391 val_sens95=0.6783 val_sens95_untreated=0.4839 val_dice_pos=0.5217 minutes=19.4912
+[pg_base s0] ep9 cls=0.0472 seg=0.3409 val_auroc=0.9343 val_sens95=0.6478 val_sens95_untreated=0.4194 val_dice_pos=0.4854 minutes=21.6595
+[pg_base s0] ep10 cls=0.0251 seg=0.3253 val_auroc=0.9378 val_sens95=0.6348 val_sens95_untreated=0.4194 val_dice_pos=0.4985 minutes=23.8262
+[pg_base s0] ep11 cls=0.0206 seg=0.3123 val_auroc=0.9345 val_sens95=0.6913 val_sens95_untreated=0.4839 val_dice_pos=0.4826 minutes=25.9919
+[pg_base s0] ep12 cls=0.0123 seg=0.2991 val_auroc=0.9326 val_sens95=0.6522 val_sens95_untreated=0.3871 val_dice_pos=0.5019 minutes=28.1565
+[pg_base s0] ep13 cls=0.0116 seg=0.2838 val_auroc=0.9337 val_sens95=0.6565 val_sens95_untreated=0.3871 val_dice_pos=0.4696 minutes=30.3171
+[pg_base s0] ep14 cls=0.0093 seg=0.2726 val_auroc=0.9333 val_sens95=0.6652 val_sens95_untreated=0.4839 val_dice_pos=0.4722 minutes=32.4805
+[pg_base s0] ep15 cls=0.0043 seg=0.2610 val_auroc=0.9328 val_sens95=0.6870 val_sens95_untreated=0.5161 val_dice_pos=0.4618 minutes=34.6415
+[pg_base s0] ep16 cls=0.0038 seg=0.2592 val_auroc=0.9345 val_sens95=0.6957 val_sens95_untreated=0.5806 val_dice_pos=0.4480 minutes=36.7930
+[pg_base s0] ep17 cls=0.0024 seg=0.2501 val_auroc=0.9318 val_sens95=0.7043 val_sens95_untreated=0.5806 val_dice_pos=0.4375 minutes=38.9503
