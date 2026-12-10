@@ -156,3 +156,12 @@ external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
 == [pg_a] pg_no_c2 seed 0
 /usr/local/lib/python3.11/dist-packages/torch/optim/lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   warnings.warn(
+pushed: progress 12:22
+[pg_no_c2 s0] ep0 cls=0.9808 seg=1.4980 val_auroc=0.9006 val_sens95=0.4870 val_sens95_untreated=0.2903 val_dice_pos=0.1658 minutes=2.1614
+[pg_no_c2 s0] ep1 cls=0.3884 seg=0.8873 val_auroc=0.9302 val_sens95=0.5522 val_sens95_untreated=0.4194 val_dice_pos=0.3481 minutes=4.3245
+[pg_no_c2 s0] ep2 cls=0.3279 seg=0.6607 val_auroc=0.9326 val_sens95=0.6739 val_sens95_untreated=0.3871 val_dice_pos=0.4417 minutes=6.4882
+[pg_no_c2 s0] ep3 cls=0.2522 seg=0.5677 val_auroc=0.9358 val_sens95=0.7261 val_sens95_untreated=0.5161 val_dice_pos=0.4671 minutes=8.6464
+[pg_no_c2 s0] ep4 cls=0.2289 seg=0.5289 val_auroc=0.9238 val_sens95=0.7000 val_sens95_untreated=0.5484 val_dice_pos=0.4249 minutes=10.8057
+[pg_no_c2 s0] ep5 cls=0.1840 seg=0.4974 val_auroc=0.9243 val_sens95=0.7304 val_sens95_untreated=0.6129 val_dice_pos=0.3830 minutes=12.9605
+[pg_no_c2 s0] ep6 cls=0.1503 seg=0.4630 val_auroc=0.9440 val_sens95=0.7304 val_sens95_untreated=0.6774 val_dice_pos=0.5152 minutes=15.1168
+[pg_no_c2 s0] ep7 cls=0.1263 seg=0.4458 val_auroc=0.9272 val_sens95=0.7000 val_sens95_untreated=0.5806 val_dice_pos=0.4555 minutes=17.2709
