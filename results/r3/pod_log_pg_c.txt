@@ -254,3 +254,20 @@ pushed: progress 14:42
 [pg_bl_bandaru_auxcls s3] ep8 cls=0.0615 seg=0.3602 aux_cls=0.0242 val_auroc=0.9439 val_sens95=0.6870 val_sens95_untreated=0.4839 val_dice_pos=0.5025 minutes=19.6009
 [pg_bl_bandaru_auxcls s3] ep9 cls=0.0356 seg=0.3343 aux_cls=0.0202 val_auroc=0.9380 val_sens95=0.6957 val_sens95_untreated=0.5161 val_dice_pos=0.5076 minutes=21.7710
 [pg_bl_bandaru_auxcls s3] ep10 cls=0.0298 seg=0.3244 aux_cls=0.0204 val_auroc=0.9464 val_sens95=0.7000 val_sens95_untreated=0.5484 val_dice_pos=0.5291 minutes=23.9421
+pushed: progress 15:02
+[pg_bl_bandaru_auxcls s3] ep11 cls=0.0275 seg=0.3144 aux_cls=0.0152 val_auroc=0.9463 val_sens95=0.6783 val_sens95_untreated=0.4839 val_dice_pos=0.5092 minutes=26.1096
+[pg_bl_bandaru_auxcls s3] ep12 cls=0.0148 seg=0.2976 aux_cls=0.0093 val_auroc=0.9424 val_sens95=0.7000 val_sens95_untreated=0.6452 val_dice_pos=0.5040 minutes=28.2770
+[pg_bl_bandaru_auxcls s3] ep13 cls=0.0118 seg=0.2819 aux_cls=0.0089 val_auroc=0.9455 val_sens95=0.6957 val_sens95_untreated=0.5484 val_dice_pos=0.4985 minutes=30.4483
+[pg_bl_bandaru_auxcls s3] ep14 cls=0.0075 seg=0.2802 aux_cls=0.0060 val_auroc=0.9364 val_sens95=0.6696 val_sens95_untreated=0.5806 val_dice_pos=0.4906 minutes=32.6189
+[pg_bl_bandaru_auxcls s3] ep15 cls=0.0057 seg=0.2659 aux_cls=0.0065 val_auroc=0.9437 val_sens95=0.6826 val_sens95_untreated=0.5161 val_dice_pos=0.5108 minutes=34.7883
+[pg_bl_bandaru_auxcls s3] ep16 cls=0.0048 seg=0.2589 aux_cls=0.0063 val_auroc=0.9406 val_sens95=0.6913 val_sens95_untreated=0.5484 val_dice_pos=0.4947 minutes=36.9575
+[pg_bl_bandaru_auxcls s3] ep17 cls=0.0027 seg=0.2568 aux_cls=0.0043 val_auroc=0.9418 val_sens95=0.7087 val_sens95_untreated=0.5484 val_dice_pos=0.4930 minutes=39.1292
+[pg_bl_bandaru_auxcls s3] ep18 cls=0.0036 seg=0.2519 aux_cls=0.0033 val_auroc=0.9419 val_sens95=0.7130 val_sens95_untreated=0.5484 val_dice_pos=0.4878 minutes=41.3024
+/workspace/r3code/ptx/train.py:221: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(od / "best.pt", map_location=device))
+[pg_bl_bandaru_auxcls s3] ep19 cls=0.0039 seg=0.2494 aux_cls=0.0042 val_auroc=0.9423 val_sens95=0.7043 val_sens95_untreated=0.5484 val_dice_pos=0.4874 minutes=43.4721
+external set nih/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+external set ptx498/test locked (set PTX_UNLOCK_EXTERNAL=1 at Gate 2)
+== [pg_c] pg_bl_bandaru_auxcls seed 4
+/usr/local/lib/python3.11/dist-packages/torch/optim/lr_scheduler.py:216: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
