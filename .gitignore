@@ -10,3 +10,4 @@ results/runs/**/feats_*.npz
 *.safetensors
 *.part
 *.pt.part
+results/runs_pg/**/feats_*.npz

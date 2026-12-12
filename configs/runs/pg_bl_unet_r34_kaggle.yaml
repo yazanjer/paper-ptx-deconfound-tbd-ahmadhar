@@ -1,0 +1,3 @@
+base: pb_bl_unet_r34_kaggle.yaml
+name: pg_bl_unet_r34_kaggle
+data: {splits: splits_pg}
