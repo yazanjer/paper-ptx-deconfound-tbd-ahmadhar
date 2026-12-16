@@ -40,19 +40,29 @@ def get(path: str, dest: Path) -> bool:
     else:
         return False
     name = Path(path).name
-    z = dest / (name + ".zip")
-    if z.exists():
+    return settle(name, dest)
+
+
+def settle(name: str, dest: Path) -> bool:
+    """Newer kaggle clients keep the archive path (dest/images_00k/images/x.png) and may zip it; move it to dest/x.png."""
+    if (dest / name).exists():
+        return True
+    for z in list(dest.rglob(name + ".zip")):
         with zipfile.ZipFile(z) as f:
-            f.extractall(dest)
+            f.extractall(z.parent)
         z.unlink()
-    return (dest / name).exists()
+    for f in dest.rglob(name):
+        if f.is_file():
+            f.replace(dest / name)
+            return True
+    return False
 
 
 ids = pd.read_csv(a.splits / "nih.csv").query("split == @a.split").image_id.tolist()
 
 
 def one(iid):
-    if (a.raw / f"{iid}.png").exists():
+    if settle(f"{iid}.png", a.raw):
         return iid, True
     first = next(i for i, u in enumerate(UPPER) if iid <= u)
     order = [first] + [i for i in (first + 1, first - 1) if 0 <= i < 12] + [i for i in range(12) if abs(i - first) > 1]
@@ -67,9 +77,10 @@ if not meta.exists():
     get("Data_Entry_2017.csv", a.raw.parent)
 print("metadata:", meta.exists(), flush=True)
 res = []
-for k, iid in enumerate(ids):
-    res.append(one(iid))
-    if k % 50 == 0:
-        print(f"nih fetch {k}/{len(ids)} ok={sum(r[1] for r in res)}", flush=True)
+with ThreadPoolExecutor(int(os.environ.get("NIH_THREADS", "6"))) as ex:
+    for k, r in enumerate(ex.map(one, ids)):
+        res.append(r)
+        if k % 50 == 0:
+            print(f"nih fetch {k}/{len(ids)} ok={sum(r[1] for r in res)}", flush=True)
 miss = [i for i, ok in res if not ok]
 print(f"nih {a.split}: {len(ids) - len(miss)}/{len(ids)} images; missing {miss[:10]}")

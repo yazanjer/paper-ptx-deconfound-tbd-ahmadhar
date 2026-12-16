@@ -76,3 +76,21 @@ stages:
     - {command: "for i in $(seq 3); do python scripts/fetch_weights.py --runs results/runs && break; sleep 60; done; python scripts/upload_zenodo.py --runs results/runs"}
   paper_build:      # regenerate the manuscript figures from committed data (CPU only)
     - {command: "cd paper && python make_figures.py && python make_figures2.py && python make_figures3.py && cd .. && git add paper/figures"}
+  # ---------------- R3 (IEEE Access resubmission): retrain all twelve configurations on the patient-grouped
+  # SIIM-ACR split (splits_pg/), same seeds and settings. See AMENDMENT_R3.md (frozen before launch).
+  pg_a:
+    - {config: pg_full,               seeds: seeds_full}
+    - {config: pg_no_c2,              seeds: seeds_full}
+    - {config: pg_bl_unet_r34_kaggle, seeds: seeds_full}
+  pg_b:
+    - {config: pg_no_c4,              seeds: seeds_full}
+    - {config: pg_base,               seeds: seeds_full}
+    - {config: pg_bl_segformer_b2,    seeds: seeds_heavy}
+  pg_c:
+    - {config: pg_bl_groupdro,        seeds: seeds_full}
+    - {config: pg_bl_bandaru_auxcls,  seeds: seeds_full}
+    - {config: pg_sens_lambda1,       seeds: seeds_heavy}
+  pg_d:
+    - {config: pg_bl_raddino_ft,      seeds: seeds_full}
+    - {config: pg_bl_raddino_probe,   seeds: seeds_full}
+    - {config: pg_sens_lambda001,     seeds: seeds_heavy}

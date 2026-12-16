@@ -11,7 +11,7 @@ from pathlib import Path
 
 import requests
 
-REPO = "yazanjer/ptx-deconfound"
+REPO = os.environ.get("GH_REPO", "yazanjer/ptx-deconfound")
 ap = argparse.ArgumentParser()
 ap.add_argument("--runs", type=Path, default=Path("results/runs"))
 ap.add_argument("--only", nargs="*")
@@ -30,6 +30,8 @@ if tok and files:
         r = requests.post(f"https://api.github.com/repos/{REPO}/releases", headers=H,
                           json={"tag_name": a.tag, "name": "Model weights", "draft": False, "prerelease": True,
                                 "body": "best.pt per run and seed (asset name = <run>__<seed>.pt)."})
+        if r.status_code >= 400:  # another pod created the release first
+            r = requests.get(f"https://api.github.com/repos/{REPO}/releases/tags/{a.tag}", headers=H)
     rel = r.json()
     have = {x["name"] for x in rel.get("assets", [])}
     up = rel["upload_url"].split("{")[0]

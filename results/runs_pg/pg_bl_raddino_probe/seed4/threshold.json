@@ -1,0 +1,10 @@
+{
+  "threshold_spec95": 0.8025555428951935,
+  "val": {
+    "auroc": 0.9248465779072187,
+    "sens95": 0.6,
+    "sens95_untreated": 0.3870967741935484
+  },
+  "select_metric": "sens95_untreated",
+  "best": 0.3870967741935484
+}
